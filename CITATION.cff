@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Ultrasound Domain Adaptation Using Frequency Domain Analysis"
+authors:
+  - family-names: Sharifzadeh
+    given-names: Mostafa
+  - family-names: Tehrani
+    given-names: Ali K. Z.
+  - family-names: Benali
+    given-names: Habib
+  - family-names: Rivaz
+    given-names: Hassan
+preferred-citation:
+  type: conference-paper
+  title: "Ultrasound domain adaptation using frequency domain analysis"
+  authors:
+    - family-names: Sharifzadeh
+      given-names: Mostafa
+    - family-names: Tehrani
+      given-names: Ali K. Z.
+    - family-names: Benali
+      given-names: Habib
+    - family-names: Rivaz
+      given-names: Hassan
+  collection-title: "2021 IEEE International Ultrasonics Symposium (IUS)"
+  conference:
+    name: "2021 IEEE International Ultrasonics Symposium (IUS)"
+  publisher:
+    name: IEEE
+  year: 2021
+  start: 1
+  end: 4
+  doi: 10.1109/IUS52206.2021.9593856
+  identifiers:
+    - type: doi
+      value: 10.1109/IUS52206.2021.9593856
+      description: IEEE IUS 2021 paper
+    - type: doi
+      value: 10.48550/arXiv.2109.09969
+      description: arXiv preprint
+  url: "https://doi.org/10.1109/IUS52206.2021.9593856"
